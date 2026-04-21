@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(git commit *)",
+      "Bash(nvidia-smi)",
+      "Bash(python3 -m venv --help)",
+      "Bash(chmod +x /home/danan/repo/nvidia-inference-study/scripts/setup_venv.sh)",
+      "Bash(bash scripts/setup_venv.sh)",
+      "Bash(tee /tmp/setup_venv.log)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
