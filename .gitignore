@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+.venv
+env/
+
+# Jupyter (commit .py versions instead)
+.ipynb_checkpoints/
+*.ipynb
+
+# Models and weights (too large for git — use HuggingFace hub)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+models/
+weights/
+checkpoints/
+
+# CUDA build artifacts
+*.o
+*.so
+*.a
+*.cubin
+*.fatbin
+
+# Profiling outputs (commit selectively)
+*.nsys-rep
+*.sqlite
+*.qdrep
+*.ncu-rep
+
+# Benchmark raw outputs (commit summary CSVs, not raw data)
+results/raw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
