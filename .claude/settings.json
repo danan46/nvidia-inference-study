@@ -8,7 +8,9 @@
       "Bash(chmod +x /home/danan/repo/nvidia-inference-study/scripts/setup_venv.sh)",
       "Bash(bash scripts/setup_venv.sh)",
       "Bash(tee /tmp/setup_venv.log)",
-      "Read(//tmp/**)"
+      "Read(//tmp/**)",
+      "Bash(.venv/bin/python week1/pytorch_inference/precision_comparison.py)",
+      "Bash(.venv/bin/python week1/pytorch_inference/profiler_trace.py)"
     ]
   }
 }
